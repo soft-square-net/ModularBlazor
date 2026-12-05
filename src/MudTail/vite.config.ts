@@ -72,6 +72,7 @@ export default defineConfig(({ mode }) => {
         input: {
           index: path.resolve(root, 'demo/index.html'), // framework dashboard
           site: path.resolve(root, 'demo/site.html'), // public-site showcase
+          design: path.resolve(root, 'demo/design.html'), // design canvas: components and modernist blocks
           animator: path.resolve(root, 'demo/animator.html'), // GSAP Animator Studio (full screen)
         },
       },
