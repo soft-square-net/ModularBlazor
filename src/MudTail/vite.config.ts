@@ -73,6 +73,7 @@ export default defineConfig(({ mode }) => {
           index: path.resolve(root, 'demo/index.html'), // framework dashboard
           site: path.resolve(root, 'demo/site.html'), // public-site showcase
           animator: path.resolve(root, 'demo/animator.html'), // GSAP Animator Studio (full screen)
+          maps: path.resolve(root, 'demo/maps.html'), // map plugins: Google Maps, OpenStreetMap, HERE WeGo
         },
       },
     },
