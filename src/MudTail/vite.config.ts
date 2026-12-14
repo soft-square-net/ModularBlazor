@@ -74,6 +74,7 @@ export default defineConfig(({ mode }) => {
           site: path.resolve(root, 'demo/site.html'), // public-site showcase
           design: path.resolve(root, 'demo/design.html'), // design canvas: components and modernist blocks
           animator: path.resolve(root, 'demo/animator.html'), // GSAP Animator Studio (full screen)
+          maps: path.resolve(root, 'demo/maps.html'), // map plugins: Google Maps, OpenStreetMap, HERE WeGo
         },
       },
     },
